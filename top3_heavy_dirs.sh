@@ -1,8 +1,12 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 #!/bin/bash
 =======
 !/bin/bash
 >>>>>>> ece439a (Add script to display top 3 heaviest directories)
+=======
+#!/bin/bash
+>>>>>>> db912d3 (Add top3_heavy_dirs.sh script)
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
